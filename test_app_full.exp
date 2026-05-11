@@ -1,6 +1,6 @@
 #!/usr/bin/expect -f
 
-# Standard Test Case for kejilion.sh Apps
+# Standard Test Case for sh.wuyou69.top Apps
 # Usage: ./test_app_full.exp <app_id>
 
 set app_id [lindex $argv 0]
@@ -13,7 +13,7 @@ if {$app_id == ""} {
 
 send_user "\n>>> STARTING TEST FOR: $app_id <<<\n"
 
-spawn bash -c "curl -sL kejilion.sh | bash -s app $app_id"
+spawn bash -c "curl -sL sh.wuyou69.top | bash -s app $app_id"
 
 expect {
     # 如果还在主菜单（搜索页）

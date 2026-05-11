@@ -1,6 +1,6 @@
-# 🚀 开发者应用入驻指南 (kejilion.sh)
+# 🚀 开发者应用入驻指南 (sh.wuyou69.top)
 
-欢迎为 `kejilion.sh` 贡献应用！通过在 `apps/` 目录下创建 `.conf` 配置文件，您的应用将自动集成到脚本的应用市场中。
+欢迎为 `sh.wuyou69.top` 贡献应用！通过在 `apps/` 目录下创建 `.conf` 配置文件，您的应用将自动集成到脚本的应用市场中。
 
 ---
 
@@ -93,9 +93,9 @@ docker_app_plus
 
 #### 🚀 快捷安装指令模板：
 ```bash
-bash <(curl -sL kejilion.sh) app [文件名]
+bash <(curl -sL sh.wuyou69.top) app [文件名]
 ```
-示例：如果您的配置文件名为 myapp.conf，则调用指令为： bash <(curl -sL kejilion.sh) app myapp
+示例：如果您的配置文件名为 myapp.conf，则调用指令为： bash <(curl -sL sh.wuyou69.top) app myapp
 
 
 ---
@@ -106,4 +106,4 @@ bash <(curl -sL kejilion.sh) app [文件名]
 1.  **本地自测**：在自己的 VPS 上完整运行安装、更新、卸载流程，确保无报错。
 2.  **路径审计**：检查 `/home/docker/` 目录下是否正确生成了应用文件夹，且没有文件“溢出”到其他地方。
 3.  **提交申请**：将您的 `[应用名].conf` 文件通过 **Pull Request** 提交至本仓库的 `sh/apps/` 目录。
-4.  **审核发布**：维护者审核逻辑安全后，您的应用将正式上线 `kejilion.sh` 菜单。
+4.  **审核发布**：维护者审核逻辑安全后，您的应用将正式上线 `sh.wuyou69.top` 菜单。
